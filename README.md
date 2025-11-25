@@ -6,7 +6,8 @@ A modern web application for customizing iPhone cases (iPhone 7 to iPhone 17) wi
 
 ### User Features
 - **iPhone Model Selection**: Choose from iPhone 7 to iPhone 17 (including Pro models)
-- **Image Upload**: Upload up to 5 images for your custom case design
+- **Image Upload**: Upload images for your custom case design with drag & drop support
+- **Image Masking**: Images are automatically clipped to the printable case area, excluding camera cutout
 - **Text Customization**: Add custom text with color and font selection
 - **Live Preview**: See your design in real-time on an iPhone mockup
 - **Request Submission**: Submit your customization request with contact information
@@ -178,4 +179,3 @@ ISC
 ## Support
 
 For issues or questions, please contact the development team.
-
